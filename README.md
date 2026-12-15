@@ -7,6 +7,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Prototype-113322&color=00FF41&style=flat-square&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/Prototype-113322?label=FOLLOWERS&style=flat-square&color=00FF41)
 
+🖥️ **[Full interactive terminal profile →](https://prototype-113322.github.io)**
+
 </div>
 
 ---
@@ -104,6 +106,7 @@ Apr – May 2025 | React, HTML, CSS, JavaScript
 
 [![Email](https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:sarwarkhalid33@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/muhammad-sarwar14)
+[![Terminal Profile](https://img.shields.io/badge/Terminal_Profile-1FB6B8?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://prototype-113322.github.io)
 
 </div>
 
