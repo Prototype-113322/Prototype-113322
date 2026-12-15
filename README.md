@@ -16,7 +16,7 @@
 
 ## 📋 Case file
 
-> Software Engineering graduate (BSSE), Karachi University (UBIT) — **awaiting final semester result.**
+> Software Engineering graduate (BSSE), Karachi University (UBIT)
 > SOC-analyst-focused, with hands-on investigation experience across phishing, ransomware, network intrusion, and web-application vulnerability scenarios. Based in Karachi, Pakistan.
 
 <br>
